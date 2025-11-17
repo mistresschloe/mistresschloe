@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your BDSM Business - 18+ Only</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Age Gate Overlay (hidden until JS shows it) -->
+  <div id="age-gate" class="age-gate">
+    <div class="age-gate-content">
+      <h1>Age Verification Required</h1>
+      <p>This site contains adult content for 18+ only. By entering, you confirm you are of legal age.</p>
+      <button id="enter-btn">I Am 18+ - Enter</button>
+      <button id="exit-btn">Under 18 - Exit</button>
+    </div>
+  </div>
+
+  <!-- Main Content (hidden until age confirmed) -->
+  <div id="main-content" style="display: none;">
+
+    <header>
+     <div class="logo-container">
+  <img src="assets/logo.png" alt="Your Logo" class="logo">
+  ><h1 class="logo-text">Mistress Chloe</h1>
+</div>
+      <nav>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#signup">Sign Up</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section id="about">
+      <h2>About Us</h2>
+      <p>We offer premium BDSM experiences with a focus on safety, consent, and dominance. Explore your limits.</p>
+    </section>
+
+    <section id="services">
+      <h2>Our Services</h2>
+      <p>Custom sessions, gear, and community events for adults seeking power dynamics.</p>
+    </section>
+
+    <section id="signup">
+      <h2>Sign Up</h2>
+      <form id="signup-form">
+        <label for="name">Name:</label>
+        <input type="text" id="name" required>
+        
+        <label for="email">Email:</label>
+        <input type="email" id="email" required>
+        
+        <label for="age">Confirm Age (18+):</label>
+        <input type="number" id="age" min="18" required>
+        
+        <button type="submit">Sign Up</button>
+      </form>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <p>Email: info@yourbdsmbusiness.com</p>
+      <form id="contact-form">
+        <label for="message">Message:</label>
+        <textarea id="message" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </section>
+
+    <footer>
+      <p>&copy; 2025 Your BDSM Business. 18+ Only. All rights reserved.</p>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
